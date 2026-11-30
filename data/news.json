@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-11-18T07:24:51.252083+00:00",
+  "updated_at": "2026-11-30T08:15:03.852589+00:00",
   "sources": {
     "note": "https://note.com/miraiz_t/rss",
     "prtimes": "https://prtimes.jp/companyrdf.php?company_id=189122"
   },
   "items": [
+    {
+      "source": "note",
+      "title": "友達から「遊ぼう」と連絡が来たら。不登校の子と考える返事の仕方",
+      "url": "https://note.com/miraiz_t/n/n53fa84f86bdc",
+      "published": "2026-11-30T12:06:34+09:00",
+      "description": "「久しぶり！ 今度遊ばない？」学校を休んでいる子どもに、友達から連絡が届いた。",
+      "image": "https://assets.st-note.com/production/uploads/images/342667708/rectangle_large_type_2_4bf130ba822ef713c4d55157dc260829.png?width=800"
+    },
+    {
+      "source": "note",
+      "title": "【2026年最新】不登校の小中学生が35万人を超える。文科省の最新調査から見える、子どもたちの今",
+      "url": "https://note.com/miraiz_t/n/n080abc8831ef",
+      "published": "2026-11-30T12:02:21+09:00",
+      "description": "2026年11月26日、文部科学省から、2025年度（令和7年度）の不登校に関する最新の調査結果が発表されました。全国の小中学校における不登校児童生徒数は、357,708人。過去最多を更新しました。",
+      "image": "https://assets.st-note.com/production/uploads/images/342665880/rectangle_large_type_2_5321c0e7d52f1cf32bfbed7377af22e0.png?width=800"
+    },
     {
       "source": "note",
       "title": "学校行事が気になるけれど、参加は迷う。学校に相談しておきたいこと",
