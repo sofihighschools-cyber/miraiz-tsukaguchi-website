@@ -64,6 +64,11 @@ $role = field('role', 100, true);
 $grade = field('grade', 100);
 $tel = field('tel', 50, true);
 $email = field('email', 254);
+$area = field('area', 300);
+$referral = field('referral', 300);
+if (preg_match('/[\\r\\n]/', $area . $referral)) {
+    fail(422, 'お住まいの地域とMIRAIZを知ったきっかけは、それぞれ1行で入力してください。');
+}
 $message = field('message', 15000);
 $agree = field('agree', 10, true);
 $purposes = $_POST['purpose'] ?? [];
@@ -82,7 +87,7 @@ foreach ($purposes as $purpose) {
     }
 }
 // Same payload can be retried safely when the browser loses the response.
-$digest = hash('sha256', json_encode([$name, $role, $grade, $tel, $email, $message, $purposes]));
+$digest = hash('sha256', json_encode([$name, $role, $grade, $tel, $email, $message, $purposes, $area, $referral]));
 if (isset($_SESSION['sent'][$digest]) && $_SESSION['sent'][$digest] > time() - 3600) {
     respond(200, ['ok' => true]);
 }
@@ -116,6 +121,7 @@ $recipient = 'contact@sofi-school.com';
 $subject = '=?UTF-8?B?' . base64_encode('【MIRAIZ阪急塚口校】お問い合わせ') . '?=';
 $body = "MIRAIZ阪急塚口校の公式サイトからお問い合わせが届きました。\n\n"
     . "お名前：{$name}\nご記入者：{$role}\n学年：{$grade}\n電話番号：{$tel}\nメールアドレス：{$email}\n"
+    . "お住まいの地域：{$area}\nMIRAIZを知ったきっかけ：{$referral}\n"
     . 'ご希望の内容：' . implode('、', array_unique($purposes))
     . "\n\nご相談内容：\n{$message}\n\n個人情報の取り扱い：同意済み\n";
 $headers = [
