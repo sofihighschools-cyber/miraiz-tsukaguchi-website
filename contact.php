@@ -72,13 +72,13 @@ if (preg_match('/[\\r\\n]/', $area . $referral)) {
 $message = field('message', 15000);
 $agree = field('agree', 10, true);
 $purposes = $_POST['purpose'] ?? [];
-$allowedPurposes = ['見学したい', '体験したい', '資料が欲しい', 'まず相談したい'];
+$allowedPurposes = ['見学したい', '体験したい', 'まず相談したい'];
 $allowedGrades = ['', '小学1年', '小学2年', '小学3年', '小学4年', '小学5年', '小学6年', '中学1年', '中学2年', '中学3年', 'その他'];
 if (!in_array($role, ['保護者', '本人', '学校・支援機関の方', 'その他'], true)
     || !in_array($grade, $allowedGrades, true) || $agree !== 'on'
     || !preg_match('/\A[0-9０-９+＋()（） 　\-ー−]{6,50}\z/u', $tel)
     || ($email !== '' && (!filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n]/', $email)))
-    || !is_array($purposes) || count($purposes) < 1 || count($purposes) > 4) {
+    || !is_array($purposes) || count($purposes) < 1 || count($purposes) > count($allowedPurposes)) {
     fail(422, 'ご記入者・電話番号・メールアドレス・ご希望の内容・同意をご確認ください。');
 }
 foreach ($purposes as $purpose) {
