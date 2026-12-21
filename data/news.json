@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-07T08:03:10.110981+00:00",
+  "updated_at": "2026-12-21T05:34:42.074028+00:00",
   "sources": {
     "note": "https://note.com/miraiz_t/rss",
     "prtimes": "https://prtimes.jp/companyrdf.php?company_id=189122"
   },
   "items": [
+    {
+      "source": "note",
+      "title": "音が気になる子のフリースクール見学。予約前に聞いておきたいこと",
+      "url": "https://note.com/miraiz_t/n/n55ac93a024d9",
+      "published": "2026-12-21T14:00:08+09:00",
+      "description": "「にぎやかなところは苦手。でも、少し見てみたい」。お子さんがそう話してくれたら、どんな活動があるかと同じくらい、見学先でどんな音が聞こえるかも気になります。電話で「静かですか」と聞いてみたいけれど、何をどう伝えればいいか迷うこともあると思います。予約前に聞いておきたいのは、普段はどんな音がするか、…",
+      "image": "https://assets.st-note.com/production/uploads/images/353178968/rectangle_large_type_2_96bf4a4ad48ca1e0246ad92a7d74891d.png?width=800"
+    },
     {
       "source": "note",
       "title": "学校の学習用端末を家で使いたい。不登校のとき、学校に何を聞けばいい？",
