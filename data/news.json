@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-21T05:34:42.074028+00:00",
+  "updated_at": "2026-12-22T13:56:50.575823+00:00",
   "sources": {
     "note": "https://note.com/miraiz_t/rss",
     "prtimes": "https://prtimes.jp/companyrdf.php?company_id=189122"
   },
   "items": [
+    {
+      "source": "note",
+      "title": "フリースクールの体験でお昼が気になるときに、予約前に聞けること。",
+      "url": "https://note.com/miraiz_t/n/nde6148404ef3",
+      "published": "2026-12-22T17:03:01+09:00",
+      "description": "「フリースクールって、お昼はみんなと一緒に食べるの？」「一人でお弁当を食べてもいいのかな？」",
+      "image": "https://assets.st-note.com/production/uploads/images/353789004/rectangle_large_type_2_4bdfba9ca87a3f54af009abe58b8ffbe.png?width=800"
+    },
     {
       "source": "note",
       "title": "音が気になる子のフリースクール見学。予約前に聞いておきたいこと",
@@ -100,14 +108,6 @@
       "published": "2026-10-28T10:24:54+09:00",
       "description": "「今日、学校どうする？」「学校で何かあったの？」",
       "image": "https://assets.st-note.com/production/uploads/images/329364594/rectangle_large_type_2_3a76ee7dd374d327b3ff6cc924e9de42.png?width=800"
-    },
-    {
-      "source": "note",
-      "title": "フリースクールは出席扱いになる？ 尼崎で在籍校に聞いておきたいこと",
-      "url": "https://note.com/miraiz_t/n/n9a1a74735040",
-      "published": "2026-10-27T22:27:49+09:00",
-      "description": "「フリースクールに通えば、学校の出席になるの？」",
-      "image": "https://assets.st-note.com/production/uploads/images/329223619/rectangle_large_type_2_cebb432cf61c12f4c7c9a2aa30a0fdbe.png?width=800"
     }
   ]
 }
