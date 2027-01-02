@@ -16,9 +16,12 @@ RewriteCond %{THE_REQUEST} \s/+news\.html(?:[?\s]) [NC]
 RewriteRule ^news\.html$ /news [R=301,L]
 RewriteCond %{THE_REQUEST} \s/+hyogo-freeschool-guide\.html(?:[?\s]) [NC]
 RewriteRule ^hyogo-freeschool-guide\.html$ /hyogo-freeschool-guide [R=301,L]
-RewriteRule ^(news|hyogo-freeschool-guide)/$ /$1 [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+amagasaki-freeschool-cost\.html(?:[?\s]) [NC]
+RewriteRule ^amagasaki-freeschool-cost\.html$ /amagasaki-freeschool-cost [R=301,L]
+RewriteRule ^(news|hyogo-freeschool-guide|amagasaki-freeschool-cost)/$ /$1 [R=301,L]
 
 # 正規URLから静的HTMLを配信
+RewriteRule ^amagasaki-freeschool-cost/?$ amagasaki-freeschool-cost.html [L]
 RewriteRule ^news/?$ news.html [L]
 RewriteRule ^hyogo-freeschool-guide/?$ hyogo-freeschool-guide.html [L]
 
